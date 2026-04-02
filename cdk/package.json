@@ -1,0 +1,24 @@
+{
+  "name": "lambda-duckdb",
+  "version": "0.1.0",
+  "bin": {
+    "lambda-duckdb": "bin/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "cdk": "cdk",
+    "cdk:deploy": "cdk deploy --require-approval=never --all",
+    "cdk:destroy": "cdk destroy --require-approval=never --all"
+  },
+  "devDependencies": {
+    "aws-cdk": "^2.241.0",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.9.3"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.241.0",
+    "cargo-lambda-cdk": "^0.0.36",
+    "constructs": "^10.5.1"
+  }
+}

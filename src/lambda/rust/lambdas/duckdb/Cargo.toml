@@ -1,0 +1,14 @@
+[package]
+name = "duckdb-query"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+common = { path = "../../libs/common" }
+serde = { workspace = true, features = ["derive"] }
+serde_json.workspace = true
+lambda_runtime.workspace = true
+tokio.workspace = true
+chrono.workspace = true
+duckdb.workspace = true
+tracing.workspace = true

@@ -17,7 +17,7 @@
     "typescript": "~5.9.3"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.241.0",
+    "aws-cdk-lib": "^2.262.1",
     "cargo-lambda-cdk": "^0.0.36",
     "constructs": "^10.5.1"
   }
